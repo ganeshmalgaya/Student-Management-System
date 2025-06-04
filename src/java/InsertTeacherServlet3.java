@@ -67,7 +67,7 @@ try {
     Class.forName("com.mysql.cj.jdbc.Driver");
 
     // Connect to MySQL database
-    conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/lalit4?useSSL=false&allowPublicKeyRetrieval=true", "root", "Root");
+    conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/ganesh4?useSSL=false&allowPublicKeyRetrieval=true","root","root");
 
     // Prepare the SQL insert statement with optional marks
     String sql = "INSERT INTO studentsmarks (roll_no, student_name, class, english_marks, math_marks, "

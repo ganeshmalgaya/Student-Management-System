@@ -27,7 +27,7 @@ public class Registration extends HttpServlet {
         try {
             // Load the JDBC driver and establish a connection
             Class.forName("com.mysql.cj.jdbc.Driver");
-            con = DriverManager.getConnection("jdbc:mysql://localhost/lalit4?useSSL=false&allowPublicKeyRetrieval=true", "root", "Root");
+            con = DriverManager.getConnection("jdbc:mysql://localhost/ganesh4?useSSL=false&allowPublicKeyRetrieval=true", "root", "root");
 
             // Create a Statement object
             stmt = con.createStatement();

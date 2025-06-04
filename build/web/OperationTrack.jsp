@@ -40,7 +40,7 @@
     try {
                     Class.forName("com.mysql.cj.jdbc.Driver");
         // Establish database connection
-            conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/lalit4?useSSL=false&allowPublicKeyRetrieval=true", "root", "Root");
+            conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/ganesh4?useSSL=false&allowPublicKeyRetrieval=true", "root", "root");
         stmt = conn.createStatement();
         String sql = "SELECT * FROM operationtrack";
         rs = stmt.executeQuery(sql);

@@ -6,7 +6,7 @@
     if (rollNo != null && !rollNo.trim().isEmpty()) {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/lalit4?useSSL=false&allowPublicKeyRetrieval=true", "root", "Root");
+            Connection con = DriverManager.getConnection("jdbc:mysql://localhost:3306/ganesh4?useSSL=false&allowPublicKeyRetrieval=true", "root", "root");
 
             String query = "SELECT name FROM studentsdata WHERE roll_no = ?";
             PreparedStatement pst = con.prepareStatement(query);

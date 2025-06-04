@@ -55,7 +55,7 @@ public class UpdateServlet extends HttpServlet {
 
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/lalit4?useSSL=false&allowPublicKeyRetrieval=true", "root", "Root");
+            conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/ganesh4?useSSL=false&allowPublicKeyRetrieval=true", "root", "root");
 
             if(bdata!=null)
             {

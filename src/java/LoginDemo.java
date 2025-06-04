@@ -19,7 +19,7 @@ public class LoginDemo extends HttpServlet {
         try {
             // Load the JDBC driver and establish a connection
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con = DriverManager.getConnection("jdbc:mysql:///lalit4?useSSL=false&allowPublicKeyRetrieval=true", "root", "Root");
+            Connection con = DriverManager.getConnection("jdbc:mysql:///ganesh4?useSSL=false&allowPublicKeyRetrieval=true", "root", "root");
 
             String query = "";
 

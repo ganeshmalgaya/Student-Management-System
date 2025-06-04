@@ -23,7 +23,7 @@ public class InsertAdminServlet extends HttpServlet {
         try {
             // Connect to database
             Class.forName("com.mysql.cj.jdbc.Driver");
-            conn = DriverManager.getConnection("jdbc:mysql://localhost/lalit4?useSSL=false&allowPublicKeyRetrieval=true", "root", "Root");
+            conn = DriverManager.getConnection("jdbc:mysql://localhost/ganesh4?useSSL=false&allowPublicKeyRetrieval=true", "root", "root");
 
             // Check if the roll_no and class combination already exists
             String checkSql = "SELECT * FROM studentsdata WHERE roll_no = ? AND class = ?";

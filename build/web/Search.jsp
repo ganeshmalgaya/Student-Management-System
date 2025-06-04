@@ -180,7 +180,7 @@
         if (rollNo != null && !rollNo.trim().isEmpty()) {
             try {
                 Class.forName("com.mysql.cj.jdbc.Driver");
-                Connection con = DriverManager.getConnection("jdbc:mysql:///lalit4?useSSL=false", "root", "Root");
+                Connection con = DriverManager.getConnection("jdbc:mysql:///ganesh4?useSSL=false", "root", "root");
                 Statement st = con.createStatement();
 
                 // Get student details

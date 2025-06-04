@@ -103,7 +103,7 @@
         try {
             // Load the JDBC driver and establish connection
             Class.forName("com.mysql.cj.jdbc.Driver");
-            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/lalit4?useSSL=false&allowPublicKeyRetrieval=true", "root", "Root");
+            con = DriverManager.getConnection("jdbc:mysql://localhost:3306/ganesh4?useSSL=false&allowPublicKeyRetrieval=true", "root", "root");
 
             if (viewOption.equals("Student Data")) {
 %>

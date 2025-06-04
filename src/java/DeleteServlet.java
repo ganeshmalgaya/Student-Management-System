@@ -48,7 +48,7 @@ public class DeleteServlet extends HttpServlet {
 
                 try {
                     Class.forName("com.mysql.cj.jdbc.Driver");
-                    con = DriverManager.getConnection("jdbc:mysql:///lalit4?useSSL=false", "root", "Root");
+                    con = DriverManager.getConnection("jdbc:mysql:///ganesh4?useSSL=false", "root", "root");
                     pstmt = con.prepareStatement(deleteSQL);
                     pstmt.setString(1, rollNo);
                     
